@@ -1,0 +1,5 @@
+name: "ffmpeg"
+title: "FFmpeg"
+description: "Probe, convert, trim, resize and otherwise process audio and video with the ffmpeg and ffprobe binaries already installed on this machine."
+category: "Work and knowledge"
+include_in_prompt: true
