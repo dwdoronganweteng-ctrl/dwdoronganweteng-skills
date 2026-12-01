@@ -1,0 +1,5 @@
+name: "agentskills-reference"
+title: "Agent Skills Reference"
+description: "Use the agentskills.io specification and guides bundled locally when creating, fixing or evaluating a skill or its SKILL.md."
+category: "Work and knowledge"
+include_in_prompt: true
